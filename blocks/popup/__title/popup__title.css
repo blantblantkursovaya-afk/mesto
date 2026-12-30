@@ -1,0 +1,2 @@
+.popup__title { margin: 0 0 50px; font-size: 24px; font-weight: 900; }
+@media screen and (max-width: 630px) { .popup__title { margin-bottom: 40px; font-size: 18px; } }
