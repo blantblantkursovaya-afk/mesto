@@ -2,7 +2,7 @@
 
 Адаптивная страница с профилем и карточками мест (от 320px до 1280px).
 
-**GitHub Pages:** https://USERNAME.github.io/mesto/
+**GitHub Pages:** https://blantblantkursovaya-afk.github.io/mesto/
 
 ## Что сделано
 - вёрстка по макету Figma, файловая структура Nested БЭМ;
