@@ -1,0 +1,2 @@
+.profile__job { margin: 10px 0 0; font-size: 18px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+@media screen and (max-width: 630px) { .profile__job { font-size: 14px; } }

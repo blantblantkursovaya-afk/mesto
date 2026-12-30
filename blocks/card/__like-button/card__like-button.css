@@ -1,0 +1,2 @@
+.card__like-button { flex-shrink: 0; width: 22px; height: 20px; padding: 0; border: none; background: transparent no-repeat center; cursor: pointer; background-image: url(../../../images/like.svg); }
+.card__like-button:hover { opacity: .5; }
